@@ -1,0 +1,7 @@
+C:\Proyectos\Soltec\Soltec.Arba\obj\Debug\Soltec.Arba.csproj.AssemblyReference.cache
+C:\Proyectos\Soltec\Soltec.Arba\obj\Debug\Soltec.Arba.csproj.CoreCompileInputs.cache
+C:\Proyectos\Soltec\Soltec.Arba\bin\Debug\Soltec.Arba.dll
+C:\Proyectos\Soltec\Soltec.Arba\bin\Debug\Soltec.Arba.pdb
+C:\Proyectos\Soltec\Soltec.Arba\obj\Debug\Soltec.Arba.dll
+C:\Proyectos\Soltec\Soltec.Arba\obj\Debug\Soltec.Arba.pdb
+C:\Proyectos\Soltec\Soltec.ARBA\bin\Debug\Soltec.Arba.tlb
